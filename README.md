@@ -1,3 +1,7 @@
+> [!NOTE]
+> **Hackathon fork: n8n test runner.** This fork adds [`test-runner/`](test-runner/), unit tests for n8n workflows: YAML test suites, mocked nodes, branch and error assertions, a web UI, and a CLI for CI.
+> Project page: **https://softchris.github.io/n8n-copy/** · Docs: [test-runner/README.md](test-runner/README.md)
+
 ![Banner image](https://raw.githubusercontent.com/n8n-io/n8n/master/assets/readme-banner.jpg)
 
 # n8n – The Platform for AI Agents and Workflow Automation
